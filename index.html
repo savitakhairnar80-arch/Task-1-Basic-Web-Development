@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Web Development Basics - Savita Khairnar</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body class="light">
+
+ 
+  <div class="mode-toggle">
+      <button id="toggleBtn">🌙 Dark Mode</button>
+  </div>
+
+ 
+  <div class="particles">
+    <span style="--i:11;"></span>
+    <span style="--i:24;"></span>
+    <span style="--i:36;"></span>
+    <span style="--i:47;"></span>
+    <span style="--i:58;"></span>
+    <span style="--i:69;"></span>
+    <span style="--i:80;"></span>
+  </div>
+
+  <div class="container">
+
+   
+    <header class="hero">
+        <h1 class="fade-in">🚀 Start Your Web Journey</h1>
+          <p class="fade-in subtitle">Master HTML, CSS & JavaScript Step by Step</p>
+
+        <div class="hero-buttons">
+          <button onclick="showAlert()">Get Started 🚀</button>
+        </div>
+        <div class="hero-photo">
+            <img src="image/photo.png" alt="Savita Khairnar">
+        </div>
+    </header>
+
+    <main>
+    
+      <section class="card slide-in" id="card1">
+          <h2>What is Web Development?</h2>
+          <p>
+              Web development is the process of building websites and web applications.
+              HTML structures content, CSS styles it, and JavaScript adds interactivity.
+              This project demonstrates basic web development concepts in a modern, interactive way.
+          </p>
+          <button onclick="highlightCard('card1')">Highlight this card</button>
+      </section>
+
+   
+      <section class="card slide-in" id="card2">
+          <h2>Learn More Resources</h2>
+          <p>
+              For free tutorials and references, visit 
+              <a href="https://developer.mozilla.org/" target="_blank">MDN Web Docs</a>.  
+              Explore HTML, CSS, and JavaScript to create modern websites.
+          </p>
+          <button onclick="openLink()">Open MDN</button>
+      </section>
+
+      
+      <section class="card slide-in contact-card" id="contact">
+          <h2>Contact Me</h2>
+          <p>📧 Email: 
+              <a href="mailto:savitakhairnar80@gmail.com" class="contact-link email">
+                  savitakhairnar80@gmail.com
+              </a>
+          </p>
+          <p>📞 Phone: 
+              <a href="tel:8010849733" class="contact-link phone">
+                  8010849733
+              </a>
+          </p>
+          <p>🔗 LinkedIn: 
+              <a href="https://www.linkedin.com/in/savita-khairnar-601421381" target="_blank" class="contact-link linkedin">
+                  Savita Khairnar
+              </a>
+          </p>
+      </section>
+
+    </main>
+
+    <footer class="fade-in">
+        <p>© 2026 Savita Khairnar | Web Development Internship</p>
+    </footer>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
